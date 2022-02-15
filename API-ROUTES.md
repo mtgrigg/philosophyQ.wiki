@@ -1,7 +1,3 @@
-# MVP List
-
-Description Here
-
 
 ## 1. Splash
 This page will have login and signup forms and will not allow a user to access the rest of the site without first logging in. 
