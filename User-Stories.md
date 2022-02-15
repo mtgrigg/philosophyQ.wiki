@@ -9,7 +9,11 @@
 
 ## Comments
 **View Comment**
-- As a logged-in user, I want to be able to view all comments for all of the tweets in my feed.(GET)
+- As a logged-in user, I want to be able to view all comments for all of the tweets in my feed.
+(GET) Acceptance Criteria:
+- On the page for a specific tweet, there is a list of comments beneath the tweet. 
+- In the list of comments, all of the comments for a tweet are displayed. 
+- Each comment has the username of the author, the time posted, and the comment itself. 
 
 **Create Comment**
 - As a logged-in user, I want to be able to write a comment for a tweet (POST)
