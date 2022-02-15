@@ -19,4 +19,5 @@
 - As a logged-in user, I want to be able to edit and delete any of my comments should I change my mind or want to fix a typo. (EDIT, DELETE)
 
 
-## Search- As a logged-in user, I want to be able to search for keywords and have the most relevant tweets appear.
+## Search
+- As a logged-in user, I want to be able to search for keywords and have the most relevant tweets appear.
