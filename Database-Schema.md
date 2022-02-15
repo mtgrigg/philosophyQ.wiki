@@ -7,6 +7,7 @@
 | email | string | not null, unique |
 | img_url| string | 
 | bio| text | 
+| hashed_password|integer| not null| 
 |created_at |timestamp|
 |updated_at |timestamp|
 
