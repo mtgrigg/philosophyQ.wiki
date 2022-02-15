@@ -36,7 +36,7 @@
 * user_id references Users table
 * tweet_id references Tweets table
 
-#Likes
+# Likes
 | Column name | Date type | Details |
 |-------------|-----------|---------|
 |id |int|not null, primary key|
