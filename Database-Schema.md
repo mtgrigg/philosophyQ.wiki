@@ -37,17 +37,7 @@
 * userId references Users table
 * tweetId references Tweets table
 
-# Likes
-| Column name | Date type | Details |
-|-------------|-----------|---------|
-|id |int|not null, primary key|
-|userId|int|not null|
-|tweetId|int|not null|
-|createdAt |timestamp|
-|updatedAt |timestamp|
 
-* userId references Users table
-* tweetId references Tweets table
 
 
 
