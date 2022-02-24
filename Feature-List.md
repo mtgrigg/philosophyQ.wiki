@@ -12,7 +12,4 @@ Description Here
 ## 2. Comments (CRUD)
 - Logged in users can post comments on tweets
 - Owner of the comment can edit/delete the comment.
-
-
-## 3. Search
-- Users can search different tweets by keyword
+- All users/non-users can see comments.
