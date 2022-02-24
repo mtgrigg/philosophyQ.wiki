@@ -26,5 +26,3 @@ Users can sign up, log in, and log in as demo.
 * PUT/comments/:commentId: edits a comment
 * DELETE/comments/:commentId: deletes a comment
 
-## 5. Search
-* GET/search: gets all tweets with terms from search
